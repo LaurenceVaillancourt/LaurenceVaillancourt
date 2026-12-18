@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<metadata
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:title>Événements touristiques Nord-Est canadien - 2025</dc:title>
+<dc:creator>Office du tourisme de l'EBSI</dc:creator>
+<dc:subject>tourisme</dc:subject>
+<dc:subject>événements culturels</dc:subject>
+<dc:subject>nord-est canadien</dc:subject>
+<dc:description>Jeu de données présentant les informations touristiques des événements culturels dans des villes du nord-est canadien pour l'année 2025 (titre de l'événement, organisateur, dates, localisation et liens associés).</dc:description>
+<dc:publisher>Office du tourisme de l'EBSI</dc:publisher>
+<dc:contributor>Laurence Vaillancourt</dc:contributor>
+<dc:date>2026-12-16</dc:date>
+<dc:type>dataset</dc:type>
+<dc:format>application/json</dc:format>
+<dc:identifier>https://github.com/LaurenceVaillancourt/donnees-tourisme-nor-est-canadien-2025/blob/main/laurence_vaillancourt_evenements.jsonld</dc:identifier>
+<dc:source>Cours SCI6201-A26</dc:source>
+<dc:language>fr-CA</dc:language>
+<dc:coverage>Nord-Est canadien</dc:coverage>
+<dc:coverage>2025</dc:coverage>
+<dc:rights>CC0 1.0 Universal (Renonciation)</dc:rights>
+
+</metadata>
