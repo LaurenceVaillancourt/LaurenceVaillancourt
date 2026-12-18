@@ -40,4 +40,4 @@ Limites : Données limitées au événements de l'année 2025 ; un suivi et une 
 Format : jeu de données en JSON-LD et fichier de métadonnées (.xml).
 Conditions d'accès : accès public sur GitHub.
 Licence : licence ouverte Creative Commons CC0 1.0.
-Citation : Office du tourisme de l’EBSI. (2025). Événements touristiques et culturels 2025 - Nord-Est canadien [ Jeu de données JSON-LD ]. GitHub : https://github.com/LaurenceVaillancourt/LaurenceVaillancourt/tree/main
+Citation : Office du tourisme de l’EBSI. (2025). Événements touristiques et culturels 2025 - Nord-Est canadien [ Jeu de données JSON-LD ]. GitHub : https://github.com/LaurenceVaillancourt/LaurenceVaillancourt
